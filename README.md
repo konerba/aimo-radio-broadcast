@@ -25,7 +25,6 @@ AIMO can pick music and take requests. It is off until you set it up.
 - With a local model, everything stays on your computer
 - A backup service can take over if one fails
 - The microphone is never sent to the AI
-- AI can make mistakes
 
 ## Privacy
 
